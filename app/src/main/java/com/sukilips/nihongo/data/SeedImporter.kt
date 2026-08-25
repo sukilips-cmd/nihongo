@@ -3,7 +3,7 @@ package com.sukilips.nihongo.data
 import android.content.Context
 import kotlinx.serialization.json.Json
 
-/** 首次啟動時，把 assets/seed/*.json 匯入 Room。之後只增量更新（REPLACE）。 */
+// 首次啟動時，把 assets 內的 seed JSON 匯入 Room。之後只增量更新（REPLACE）。
 class SeedImporter(private val context: Context, private val db: AppDatabase) {
     private val json = Json { ignoreUnknownKeys = true }
 
