@@ -1,0 +1,132 @@
+[
+ {
+  "id": "v001",
+  "word": "私",
+  "reading": "わたし",
+  "meaningZh": "我",
+  "pos": "代名詞",
+  "exampleJa": "私は台湾人です。",
+  "exampleZh": "我是台灣人。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v002",
+  "word": "水",
+  "reading": "みず",
+  "meaningZh": "水",
+  "pos": "名詞",
+  "exampleJa": "水をください。",
+  "exampleZh": "請給我水。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v003",
+  "word": "駅",
+  "reading": "えき",
+  "meaningZh": "車站",
+  "pos": "名詞",
+  "exampleJa": "駅はどこですか。",
+  "exampleZh": "車站在哪裡？",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v004",
+  "word": "食べる",
+  "reading": "たべる",
+  "meaningZh": "吃",
+  "pos": "動詞II",
+  "exampleJa": "朝ごはんを食べます。",
+  "exampleZh": "吃早餐。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v005",
+  "word": "行く",
+  "reading": "いく",
+  "meaningZh": "去",
+  "pos": "動詞I",
+  "exampleJa": "東京へ行きます。",
+  "exampleZh": "去東京。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v006",
+  "word": "大きい",
+  "reading": "おおきい",
+  "meaningZh": "大的",
+  "pos": "い形容詞",
+  "exampleJa": "このかばんは大きいです。",
+  "exampleZh": "這個包包很大。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v007",
+  "word": "静か",
+  "reading": "しずか",
+  "meaningZh": "安靜的",
+  "pos": "な形容詞",
+  "exampleJa": "この町は静かです。",
+  "exampleZh": "這個城鎮很安靜。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v008",
+  "word": "今日",
+  "reading": "きょう",
+  "meaningZh": "今天",
+  "pos": "名詞",
+  "exampleJa": "今日は暑いです。",
+  "exampleZh": "今天很熱。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v009",
+  "word": "お金",
+  "reading": "おかね",
+  "meaningZh": "錢",
+  "pos": "名詞",
+  "exampleJa": "お金がありません。",
+  "exampleZh": "沒有錢。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ },
+ {
+  "id": "v010",
+  "word": "電車",
+  "reading": "でんしゃ",
+  "meaningZh": "電車",
+  "pos": "名詞",
+  "exampleJa": "電車で行きます。",
+  "exampleZh": "搭電車去。",
+  "tags": [
+   "n5"
+  ],
+  "level": 5
+ }
+]

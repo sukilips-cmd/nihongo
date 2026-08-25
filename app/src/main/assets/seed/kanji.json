@@ -1,0 +1,134 @@
+[
+ {
+  "id": "k001",
+  "char": "日",
+  "onyomi": "ニチ、ジツ",
+  "kunyomi": "ひ、か",
+  "meaningZh": "日、太陽",
+  "strokes": 4,
+  "exampleWords": [
+   "日本",
+   "今日",
+   "毎日"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k002",
+  "char": "人",
+  "onyomi": "ジン、ニン",
+  "kunyomi": "ひと",
+  "meaningZh": "人",
+  "strokes": 2,
+  "exampleWords": [
+   "日本人",
+   "一人",
+   "大人"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k003",
+  "char": "山",
+  "onyomi": "サン",
+  "kunyomi": "やま",
+  "meaningZh": "山",
+  "strokes": 3,
+  "exampleWords": [
+   "富士山",
+   "山田"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k004",
+  "char": "水",
+  "onyomi": "スイ",
+  "kunyomi": "みず",
+  "meaningZh": "水",
+  "strokes": 4,
+  "exampleWords": [
+   "水曜日",
+   "お水"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k005",
+  "char": "大",
+  "onyomi": "ダイ、タイ",
+  "kunyomi": "おお（きい）",
+  "meaningZh": "大",
+  "strokes": 3,
+  "exampleWords": [
+   "大学",
+   "大きい"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k006",
+  "char": "小",
+  "onyomi": "ショウ",
+  "kunyomi": "ちい（さい）",
+  "meaningZh": "小",
+  "strokes": 3,
+  "exampleWords": [
+   "小学校",
+   "小さい"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k007",
+  "char": "本",
+  "onyomi": "ホン",
+  "kunyomi": "もと",
+  "meaningZh": "書、本",
+  "strokes": 5,
+  "exampleWords": [
+   "日本",
+   "本屋"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k008",
+  "char": "中",
+  "onyomi": "チュウ",
+  "kunyomi": "なか",
+  "meaningZh": "中間、裡面",
+  "strokes": 4,
+  "exampleWords": [
+   "中国",
+   "一日中"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k009",
+  "char": "上",
+  "onyomi": "ジョウ",
+  "kunyomi": "うえ、あ（がる）",
+  "meaningZh": "上",
+  "strokes": 3,
+  "exampleWords": [
+   "上手",
+   "上着"
+  ],
+  "level": 5
+ },
+ {
+  "id": "k010",
+  "char": "下",
+  "onyomi": "カ、ゲ",
+  "kunyomi": "した、さ（がる）",
+  "meaningZh": "下",
+  "strokes": 3,
+  "exampleWords": [
+   "下手",
+   "地下鉄"
+  ],
+  "level": 5
+ }
+]

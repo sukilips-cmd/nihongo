@@ -1,0 +1,102 @@
+[
+ {
+  "id": "g001",
+  "pattern": "〜は〜です",
+  "meaningZh": "A 是 B",
+  "explanationZh": "「は」提示主題，「です」是禮貌斷定。",
+  "exampleJa": "私は学生です。",
+  "exampleZh": "我是學生。",
+  "level": 5,
+  "order": 1
+ },
+ {
+  "id": "g002",
+  "pattern": "〜は〜ではありません",
+  "meaningZh": "A 不是 B",
+  "explanationZh": "「です」的否定。口語可說「じゃありません」。",
+  "exampleJa": "これは私の本ではありません。",
+  "exampleZh": "這不是我的書。",
+  "level": 5,
+  "order": 2
+ },
+ {
+  "id": "g003",
+  "pattern": "〜ですか",
+  "meaningZh": "是〜嗎？",
+  "explanationZh": "句尾加「か」變疑問句，語調上揚。",
+  "exampleJa": "あなたは日本人ですか。",
+  "exampleZh": "你是日本人嗎？",
+  "level": 5,
+  "order": 3
+ },
+ {
+  "id": "g004",
+  "pattern": "〜を〜ます",
+  "meaningZh": "（做）〜",
+  "explanationZh": "「を」標示動作對象。",
+  "exampleJa": "パンを食べます。",
+  "exampleZh": "吃麵包。",
+  "level": 5,
+  "order": 4
+ },
+ {
+  "id": "g005",
+  "pattern": "〜に行きます／来ます",
+  "meaningZh": "去／來〜",
+  "explanationZh": "「に」或「へ」表示移動方向。",
+  "exampleJa": "学校に行きます。",
+  "exampleZh": "去學校。",
+  "level": 5,
+  "order": 5
+ },
+ {
+  "id": "g006",
+  "pattern": "〜で（手段・場所）",
+  "meaningZh": "用〜／在〜",
+  "explanationZh": "「で」表示交通工具、方法或動作發生地點。",
+  "exampleJa": "バスで会社に行きます。",
+  "exampleZh": "搭巴士去公司。",
+  "level": 5,
+  "order": 6
+ },
+ {
+  "id": "g007",
+  "pattern": "〜があります／います",
+  "meaningZh": "有〜（物／人）",
+  "explanationZh": "無生命用「あります」，有生命用「います」。",
+  "exampleJa": "公園に犬がいます。",
+  "exampleZh": "公園裡有狗。",
+  "level": 5,
+  "order": 7
+ },
+ {
+  "id": "g008",
+  "pattern": "〜ました／〜ませんでした",
+  "meaningZh": "做了／沒做",
+  "explanationZh": "ます形的過去肯定與否定。",
+  "exampleJa": "昨日映画を見ました。",
+  "exampleZh": "昨天看了電影。",
+  "level": 5,
+  "order": 8
+ },
+ {
+  "id": "g009",
+  "pattern": "〜てください",
+  "meaningZh": "請〜",
+  "explanationZh": "て形＋ください，禮貌請求。",
+  "exampleJa": "ここに名前を書いてください。",
+  "exampleZh": "請在這裡寫名字。",
+  "level": 5,
+  "order": 9
+ },
+ {
+  "id": "g010",
+  "pattern": "〜たいです",
+  "meaningZh": "想要〜",
+  "explanationZh": "動詞ます形去ます＋たい。",
+  "exampleJa": "日本に行きたいです。",
+  "exampleZh": "我想去日本。",
+  "level": 5,
+  "order": 10
+ }
+]

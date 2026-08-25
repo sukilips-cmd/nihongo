@@ -1,0 +1,132 @@
+[
+ {
+  "id": "q001",
+  "section": "moji",
+  "stem": "「駅」の読み方は？",
+  "options": [
+   "えき",
+   "えく",
+   "いき",
+   "かえ"
+  ],
+  "answerIdx": 0,
+  "explanationZh": "駅（えき）＝車站。"
+ },
+ {
+  "id": "q002",
+  "section": "moji",
+  "stem": "「大きい」の読み方は？",
+  "options": [
+   "おきい",
+   "おおきい",
+   "だいきい",
+   "たいきい"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "大きい（おおきい）。"
+ },
+ {
+  "id": "q003",
+  "section": "moji",
+  "stem": "「みず」を漢字で書くと？",
+  "options": [
+   "火",
+   "水",
+   "木",
+   "土"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "水（みず）。"
+ },
+ {
+  "id": "q004",
+  "section": "bunpou",
+  "stem": "私＿学生です。",
+  "options": [
+   "は",
+   "を",
+   "に",
+   "で"
+  ],
+  "answerIdx": 0,
+  "explanationZh": "「は」提示主題。"
+ },
+ {
+  "id": "q005",
+  "section": "bunpou",
+  "stem": "パン＿食べます。",
+  "options": [
+   "は",
+   "を",
+   "に",
+   "が"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "「を」標示動作對象。"
+ },
+ {
+  "id": "q006",
+  "section": "bunpou",
+  "stem": "バス＿会社に行きます。",
+  "options": [
+   "を",
+   "で",
+   "は",
+   "の"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "「で」表示交通手段。"
+ },
+ {
+  "id": "q007",
+  "section": "bunpou",
+  "stem": "公園に犬が＿。",
+  "options": [
+   "あります",
+   "います",
+   "です",
+   "ます"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "有生命用「います」。"
+ },
+ {
+  "id": "q008",
+  "section": "dokkai",
+  "stem": "「今日は暑いです。水をください。」この人は何が欲しいですか。",
+  "options": [
+   "パン",
+   "水",
+   "本",
+   "電車"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "文中「水をください」。"
+ },
+ {
+  "id": "q009",
+  "section": "choukai",
+  "stem": "（音声）「袋はいりますか」と聞かれました。要らない時の返事は？",
+  "options": [
+   "はい、お願いします",
+   "いいえ、大丈夫です",
+   "これをください",
+   "もう一度お願いします"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "不需要時回答「大丈夫です」。"
+ },
+ {
+  "id": "q010",
+  "section": "choukai",
+  "stem": "（音声）「次は新宿、お出口は右側です」。出口はどちら？",
+  "options": [
+   "左",
+   "右",
+   "前",
+   "後ろ"
+  ],
+  "answerIdx": 1,
+  "explanationZh": "右側（みぎがわ）。"
+ }
+]

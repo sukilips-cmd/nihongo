@@ -1,0 +1,102 @@
+[
+ {
+  "id": "p001",
+  "scene": "airport",
+  "ja": "すみません、両替はどこですか。",
+  "reading": "すみません、りょうがえはどこですか",
+  "zh": "不好意思，換錢的地方在哪裡？",
+  "skill": "speak",
+  "note": "機場最常用的第一句。",
+  "order": 1
+ },
+ {
+  "id": "p002",
+  "scene": "train",
+  "ja": "この電車は新宿に行きますか。",
+  "reading": "このでんしゃはしんじゅくにいきますか",
+  "zh": "這班電車到新宿嗎？",
+  "skill": "speak",
+  "note": "把地名換掉就能用。",
+  "order": 2
+ },
+ {
+  "id": "p003",
+  "scene": "train",
+  "ja": "次は〜、お出口は右側です。",
+  "reading": "つぎは〜、おでぐちはみぎがわです",
+  "zh": "下一站是〜，出口在右側。",
+  "skill": "listen",
+  "note": "車內廣播固定句型。",
+  "order": 3
+ },
+ {
+  "id": "p004",
+  "scene": "hotel",
+  "ja": "チェックインをお願いします。",
+  "reading": "チェックインをおねがいします",
+  "zh": "麻煩辦理入住。",
+  "skill": "speak",
+  "note": "",
+  "order": 4
+ },
+ {
+  "id": "p005",
+  "scene": "konbini",
+  "ja": "袋はいりますか。",
+  "reading": "ふくろはいりますか",
+  "zh": "需要袋子嗎？",
+  "skill": "listen",
+  "note": "店員必問。回答：はい／いいえ、大丈夫です。",
+  "order": 5
+ },
+ {
+  "id": "p006",
+  "scene": "konbini",
+  "ja": "温めますか。",
+  "reading": "あたためますか",
+  "zh": "要加熱嗎？",
+  "skill": "listen",
+  "note": "便當結帳時。",
+  "order": 6
+ },
+ {
+  "id": "p007",
+  "scene": "restaurant",
+  "ja": "おすすめは何ですか。",
+  "reading": "おすすめはなんですか",
+  "zh": "推薦什麼？",
+  "skill": "speak",
+  "note": "",
+  "order": 7
+ },
+ {
+  "id": "p008",
+  "scene": "direction",
+  "ja": "駅はどこですか。",
+  "reading": "えきはどこですか",
+  "zh": "車站在哪裡？",
+  "skill": "speak",
+  "note": "",
+  "order": 8
+ },
+ {
+  "id": "p009",
+  "scene": "shopping",
+  "ja": "これをください。",
+  "reading": "これをください",
+  "zh": "請給我這個。",
+  "skill": "speak",
+  "note": "萬用購物句。",
+  "order": 9
+ },
+ {
+  "id": "p010",
+  "scene": "emergency",
+  "ja": "もう一度お願いします。",
+  "reading": "もういちどおねがいします",
+  "zh": "請再說一次。",
+  "skill": "speak",
+  "note": "聽不懂時的救場句。",
+  "order": 10
+ }
+]
